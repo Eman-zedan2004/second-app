@@ -1,0 +1,25 @@
+.App {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.App.dark {
+  background-color: black;
+  color: white;
+}
+
+.App.pink {
+  background-color: pink;
+}
+
+.App button {
+  margin-top: 5px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 500;
+}
