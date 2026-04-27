@@ -1,6 +1,7 @@
 import './App.css';
 import { useState } from 'react';
 import './theme.css';
+import { FaRegSun, FaMoon } from "react-icons/fa6";
 
 function App() {
   const [field, setField] = useState("React");
@@ -11,13 +12,13 @@ function App() {
     <div className={`App ${theme}`}>
       <h1>My field is {field}</h1>
       <button onClick={() => {
-        setField("Angular")
+        setField(field === "React" ? "Angular" : "React")
       }}>change field</button>
       <br />
       <br />
       <h1>I am a {level}</h1>
       <button onClick={() => {
-        setLevel("mid")
+        setLevel(level === "senior" ? "mid" : "senior")
       }}>change level</button>
       <br />
       <br />
@@ -37,6 +38,11 @@ function App() {
         <button onClick={() => {
           setTheme("pink")
         }}>Pink</button>
+      </div>
+      <div>
+        <button onClick={() => {
+          setTheme(theme === "dark" ? "light" : "dark")
+        }} style={{marginTop: "40px", fontSize: "20px"}}>{theme === "dark" ? <FaRegSun /> : <FaMoon />}</button>
       </div>
     </div>
   )
