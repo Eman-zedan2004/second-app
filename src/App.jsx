@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import './App.css';
 import './theme.css';
 import { useReducer } from 'react';
@@ -53,8 +54,9 @@ function App() {
       <div>
         <button onClick={() => {
           dispatch({ type: "CHANGE_THEME", newValue: Data.theme === "light" ? "dark" : "light" });
-        }} style={{marginTop: "40px", fontSize: "20px"}}>{Data.theme === "light" ? <FaRegSun /> : <FaMoon />}</button>
+        }} style={{marginTop: "30px", fontSize: "18px"}}>{Data.theme === "light" ? <FaRegSun /> : <FaMoon />}</button>
       </div>
+      <button style={{marginTop: "30px"}}><Link to="/Home">Go To Home Page</Link></button>
     </div>
   )
 }
